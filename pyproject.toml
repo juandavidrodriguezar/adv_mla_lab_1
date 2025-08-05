@@ -1,32 +1,19 @@
-[build-system]
-requires = ["flit_core >=3.2,<4"]
-build-backend = "flit_core.buildapi"
-
 [project]
-name = "adv_mla_lab_1"
-version = "0.0.1"
-description = "A short description of the project."
+name = "adv-mla-lab-1"
+version = "0.1.0"
+description = ""
 authors = [
-  { name = "Your name (or your organization/company/team)" },
+    {name = "Juan David Rodriguez",email = "juandavidroarci17@gmail.com"}
 ]
-
 readme = "README.md"
-classifiers = [
-    "Programming Language :: Python :: 3",
-    
+requires-python = ">=3.12"
+dependencies = [
+    "pandas (==2.2.2)",
+    "jupyterlab (==4.4.4)",
+    "scikit-learn (==1.5.1)"
 ]
-requires-python = "~=3.11.0"
 
 
-[tool.ruff]
-line-length = 99
-src = ["adv_mla_lab_1"]
-include = ["pyproject.toml", "adv_mla_lab_1/**/*.py"]
-
-[tool.ruff.lint]
-extend-select = ["I"]  # Add import sorting
-
-[tool.ruff.lint.isort]
-known-first-party = ["adv_mla_lab_1"]
-force-sort-within-sections = true
-
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
